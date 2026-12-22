@@ -1,0 +1,6 @@
+# neat-rsync-pure (brian-b-kavanagh) local ignores
+*.log
+.DS_Store
+.direnv/
+build/
+*.swp
